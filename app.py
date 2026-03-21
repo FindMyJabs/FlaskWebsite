@@ -30,13 +30,7 @@ vaccines = [
     
 ]
 
-class VaccineDatabase(db.Model):
-    __tablename__ = 'vaccines'
-    id = db.Column(db.Integer, primary_key=True)
-    name = db.Column(db.String(20), index=True, unique=True)
-    minage = db.Column(db.Integer)
-    # maxage = db.Column(db.Integer)
-    description = db.Column(db.Text)
+
 
 class OpinionForm(FlaskForm):
     opinion = StringField('Your Opinion: ',validators = [DataRequired(),Length(min=0,max=100)])
