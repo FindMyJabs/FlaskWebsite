@@ -11,6 +11,15 @@ app.config['SECRET_KEY'] = "Change this if actually deployed seriously" #TODO: F
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///data.sqlite3'
 db = SQLAlchemy(app)
 
+technologies = [
+    { "name": "HTML", "taught": "Autumn semester", "description": "HTML is the standard markup language for creating Web pages." },
+    { "name": "CSS", "taught": "Autumn semester", "description": "CSS is a language that describes the style of an HTML document." },
+    { "name": "JavaScript", "taught": "Spring semester", "description": "JavaScript is the programming language of HTML and the Web because it runs in all modern browsers." },
+    { "name": "Python/Flask", "taught": "Spring semester", "description": "Flask is a popular server side framework for writing web applications in Python." },
+    { "name": "SQL", "taught": "Spring semester", "description": "SQL is a standard language for storing, manipulating and retrieving data in databases." },
+    { "name": "Perl", "taught": "Aaaaaah please no!", "description": "What is this, 1999?" }
+]
+
 vaccines = [
     { "name": "MMR", "minage": 1, "maxage": 99, "description": "Treats against measles, mumps and rubella." },
     { "name": "MenACWY", "minage": 14, "maxage": 25, "description": "Treats against Meningitis strains A, C, W and Y." },
